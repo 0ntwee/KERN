@@ -30,3 +30,32 @@ data/dataset_v1/
 # Оставляем пустые папки в git, но не их содержимое, если нужно
 !data/.gitkeep
 !docs/.gitkeep
+
+# ChromaDB и другие базы данных
+*.sqlite3
+*.db
+kern_corporate_db_v2/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*-checkpoint.py
+
+# Тестовые логи
+test_*.txt
+*_log.txt
+
+# Резервные копии Obsidian
+*.bak
+
+# Скомпилированные бинарники
+protector_final
+protector_final_modified
+protector_v1
+protector_v2
+stub_protector
+
+# Python кэш
+__pycache__/
+*.pyc
+*.pyo
+src/witness/
