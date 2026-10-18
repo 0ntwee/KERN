@@ -1,3 +1,5 @@
+[🇷🇺 Читать на русском](README_RU.md) | [🇬🇧 Read in English](README.md)
+
 # KERN SYSTEMS
 > ENGINEERED TO ENDURE
 
