@@ -1,0 +1,32 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+
+# --- IDE и ОС ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# --- Данные и кэш (НИКОГДА не коммитим тяжелые файлы!) ---
+data/cache/
+data/dataset_v1/
+*.tif
+*.tiff
+*.pbf
+*.csv
+*.log
+
+# --- Специфичное для KERN ---
+# Оставляем пустые папки в git, но не их содержимое, если нужно
+!data/.gitkeep
+!docs/.gitkeep

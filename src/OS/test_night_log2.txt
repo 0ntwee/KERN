@@ -1,0 +1,9 @@
+[2026-10-13 01:24:56] [INFO] [TEST] ПОДДЕЛКА | LAMPORT: 1 | PREV: GENESIS | SIG: 897c43ed34c74ac1
+[2026-10-13 01:24:56] [CRITICAL] [TEST] Запись 2 | LAMPORT: 2 | PREV: 897c43ed34c74ac1 | SIG: e889c2eb273c14da
+[2026-10-13 01:24:56] [INFO] [NIGHT_CYCLE] === Начало цикла самодиагностики для TEST-PLATFORM-02 === | LAMPORT: 3 | PREV: e889c2eb273c14da | SIG: 13ba5f75a7b825d8
+[2026-10-13 01:24:56] [CRITICAL] [NIGHT_CYCLE] ✗ Нарушена целостность журнала! Проблем: 1 | LAMPORT: 4 | PREV: 13ba5f75a7b825d8 | SIG: 29219ddb862783e9
+[2026-10-13 01:24:56] [CRITICAL] [NIGHT_CYCLE]   → Строка 1: хеш не совпадает! Ожидался: 85f9984a2ab2a3f1, найдено: 897c43ed34c74ac1 | LAMPORT: 5 | PREV: 29219ddb862783e9 | SIG: 6946de2678e4c6d2
+[2026-10-13 01:24:56] [DEBUG] [NIGHT_CYCLE] Ресурсы: память 42%, хранилище 67% | LAMPORT: 6 | PREV: 6946de2678e4c6d2 | SIG: 97764eac55b0ba65
+[2026-10-13 01:24:56] [DEBUG] [NIGHT_CYCLE] ✓ Ресурсы в норме | LAMPORT: 7 | PREV: 97764eac55b0ba65 | SIG: 80c3f4e929b345f4
+[2026-10-13 01:24:56] [DEBUG] [NIGHT_CYCLE] ✓ Сенсоры и исполнительные механизмы в норме | LAMPORT: 8 | PREV: 80c3f4e929b345f4 | SIG: 8c19e2e5b64e6812
+[2026-10-13 01:24:56] [INFO] [NIGHT_CYCLE] === Цикл завершён. Статус: CRITICAL. Проверок: 3, пройдено: 2, провалено: 1 === | LAMPORT: 9 | PREV: 8c19e2e5b64e6812 | SIG: 26ceef3d5bbc42ef
