@@ -59,3 +59,4 @@ __pycache__/
 *.pyc
 *.pyo
 src/witness/
+sync-obsidian-to-kern.sh
