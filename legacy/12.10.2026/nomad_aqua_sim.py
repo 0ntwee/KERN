@@ -8,7 +8,7 @@ MAX_DEPTH_METERS = 50
 CRITICAL_PRESSURE = 6.0 # Бар
 
 class Witness:
-    """Протокол Свидетель: неизменяемый лог"""
+    """Протокол Witness: неизменяемый лог"""
     def __init__(self, filename="witness_log.txt"):
         self.filename = filename
         
@@ -21,7 +21,7 @@ class Witness:
         
         with open(self.filename, "a", encoding="utf-8") as f:
             f.write(final_entry)
-        print(f"📝 [СВИДЕТЕЛЬ] {message}")
+        print(f"📝 [WITNESS] {message}")
 
 class NomadAqua:
     """Эмуляция агента NOMAD AQUA на базе M-1"""
