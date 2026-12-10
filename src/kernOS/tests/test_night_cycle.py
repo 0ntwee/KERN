@@ -1,4 +1,4 @@
-"""Тесты для сервиса «Ночной Дозор»."""
+"""Тесты сервиса Night Cycle."""
 import sys
 from pathlib import Path
 
