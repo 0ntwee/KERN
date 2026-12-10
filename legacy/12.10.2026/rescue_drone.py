@@ -8,7 +8,7 @@ VALID_HQ_CODE = "HQ-9921-X"
 VALID_HSM_ID = "HSM-AQUA-M1-001"
 
 class Witness:
-    """Протокол Свидетель: добавляем записи в существующий лог"""
+    """Протокол Witness: добавляем записи в существующий лог"""
     def __init__(self, filename="witness_log.txt"):
         self.filename = filename
         
@@ -20,7 +20,7 @@ class Witness:
         
         with open(self.filename, "a", encoding="utf-8") as f:
             f.write(final_entry)
-        print(f"📝 [СВИДЕТЕЛЬ] {message}")
+        print(f"📝 [WITNESS] {message}")
 
 class RescueProcedure:
     """Эмуляция процедуры разблокировки по Архитектуре Трёх Ключей"""

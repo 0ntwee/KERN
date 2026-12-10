@@ -1,5 +1,5 @@
 """
-Протокол «Свидетель» v2 — блокчейн-структура неизменяемого журнала с Lamport timestamps.
+Протокол Witness v2 — блокчейн-структура неизменяемого журнала с Lamport timestamps.
 """
 import hashlib
 from datetime import datetime

@@ -1,5 +1,5 @@
 """
-Протокол «Три Ключа» — многофакторная аутентификация для критических действий.
+Протокол Three Keys — многофакторная аутентификация для критических действий.
 Требует одновременного совпадения: физического токена, кода из штаба и HSM-ID платформы.
 """
 from typing import Optional
@@ -8,12 +8,12 @@ from .witness import Witness
 
 class ThreeKeysAuth:
     """
-    Менеджер авторизации по архитектуре "Трёх Ключей".
+    Менеджер авторизации по архитектуре Three Keys.
     """
     def __init__(self, witness: Witness, expected_token: str, expected_hq_code: str, expected_hsm_id: str):
         """
         Args:
-            witness: Экземпляр протокола «Свидетель» для логирования.
+            witness: Экземпляр протокола Witness для логирования.
             expected_token: Ожидаемый физический токен инженера.
             expected_hq_code: Ожидаемый одноразовый код из штаба.
             expected_hsm_id: Ожидаемый аппаратный ID платформы (HSM).

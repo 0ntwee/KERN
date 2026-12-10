@@ -40,7 +40,7 @@ class BasePlatform(ABC):
         return self.auth.verify(token, hq_code, hsm_id, action)
     
     def enter_idle_mode(self) -> dict:
-        """Переход в режим ожидания и запуск «Ночного Дозора»."""
+        """Переход в режим ожидания и запуск Night Cycle."""
         self.status = "IDLE"
         self.witness.log("INFO", "PLATFORM", "Переход в режим ожидания (IDLE). Запуск самодиагностики...")
         return self.night_cycle.run_diagnostics()

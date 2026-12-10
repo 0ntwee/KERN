@@ -48,7 +48,7 @@ def test_emergency_trigger():
 
 
 def test_rescue_procedure():
-    print("\n🧪 Тест 3: Процедура спасения (Три Ключа)")
+    print("\n🧪 Тест 3: Процедура спасения (Three Keys)")
     config = {
         "token": "KEY-ALPHA-774",
         "hq_code": "HQ-9921-X",
