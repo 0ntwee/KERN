@@ -1,4 +1,4 @@
-"""Тесты для протокола «Три Ключа»."""
+"""Tests for the Three Keys protocol."""
 import sys
 from pathlib import Path
 
@@ -26,7 +26,7 @@ def test_successful_auth():
     entries = witness.get_entries(level="AUTH")
     assert len(entries) == 1
     assert "Совпадение всех 3-х ключей" in entries[0]["message"]
-    print("   ✅ Авторизация прошла успешно, записи в Свидетеле корректны")
+    print("   ✅ Авторизация прошла успешно, записи в журнале Witness корректны")
 
 
 def test_failed_auth():
