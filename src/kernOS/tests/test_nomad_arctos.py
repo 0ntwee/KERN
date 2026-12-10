@@ -46,7 +46,7 @@ def test_emergency_hypothermia():
 
 
 def test_rescue_procedure():
-    print("\n🧪 Тест 3: Процедура эвакуации (Три Ключа)")
+    print("\n🧪 Тест 3: Процедура эвакуации (Three Keys)")
     config = {
         "token": "KEY-BETA-885",
         "hq_code": "HQ-ARCTOS-Y",
