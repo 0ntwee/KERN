@@ -1,5 +1,5 @@
 """
-Сервис «Ночной Дозор» (night_cycle.py).
+Night Cycle service (night_cycle.py).
 Проводит самодиагностику системы в режиме ожидания.
 Проверяет целостность журнала, состояние платформы и ресурсы.
 """
@@ -33,7 +33,7 @@ class NightCycle:
         self.checks_passed = 0
         self.checks_failed = 0
         
-        # 1. Проверка целостности журнала «Свидетель»
+        # 1. Проверка целостности журнала Witness
         witness_ok = self._check_witness_integrity()
         
         # 2. Проверка ресурсов (эмуляция)
