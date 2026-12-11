@@ -13,8 +13,8 @@ A documented feature or architectural requirement does not imply that it has bee
 
 ## Repository structure
 - **`docs/`** — Architecture, requirements, platform concepts, engineering specifications, security principles and V&V records. Start with [KernOS architecture](docs/architecture.md), [project maturity statuses](docs/STATUS.md) and [licensing policy](docs/LICENSING.md).
-- **`src/kernOS/`** — Experimental software implementations and research prototypes.
-- **`src/OS/`** — Additional source tree whose role and relationship to `src/kernOS/` are still being clarified.
+- **`src/kernOS/`** — Primary documented location of the current experimental Python implementations and research prototypes.
+- **`src/OS/`** — A retained duplicate tree; at the time of this revision its tracked contents are identical to `src/kernOS/`. The repository documentation uses `src/kernOS/` as the primary path. The duplicate is preserved pending a separate history/reference review.
 - **`legacy/`** — Historical implementations, educational materials and drafts.
 - **`data/`** — Reserved for project data; no independent datasets are currently provided.
 
